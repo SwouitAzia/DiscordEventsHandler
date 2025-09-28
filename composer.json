@@ -1,0 +1,12 @@
+{
+      "autoload": {
+            "psr-4": {
+                  "DiscordEventsHandler\\": "src/DiscordEventsHandler/"
+            }
+      },
+      "require": {
+            "vlucas/phpdotenv": "^5.6",
+            "team-reflex/discord-php": "^10.31",
+            "byjg/singleton-pattern": "^5.0"
+      }
+}
